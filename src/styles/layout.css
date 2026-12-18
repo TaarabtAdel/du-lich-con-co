@@ -129,7 +129,7 @@
 /* ===== HERO BANNER (RESPONSIVE PICTURE: DESKTOP / TABLET / MOBILE) ===== */
 .hero-banner {
   position: relative;
-  background: #0a3573;
+  background: #ffffff;
   display: flex;
   flex-direction: column;
   overflow: hidden;
@@ -138,22 +138,9 @@
 .hero-media {
   position: relative;
   width: 100%;
-  background: linear-gradient(180deg, #095ec4 0%, #0b3c7d 100%);
   display: flex;
   justify-content: center;
   align-items: center;
-  overflow: hidden;
-}
-
-.hero-ambient-bg {
-  position: absolute;
-  inset: -24px;
-  background-size: cover;
-  background-position: center;
-  filter: blur(22px) saturate(1.1);
-  transform: scale(1.06);
-  z-index: 0;
-  pointer-events: none;
 }
 
 .hero-picture {
@@ -879,14 +866,6 @@
 }
 
 @media (max-width: 1024px) {
-  .hero-media {
-    height: auto;
-  }
-
-  .hero-ambient-bg {
-    display: none;
-  }
-
   .hero-picture {
     width: 100%;
     height: auto;
@@ -895,9 +874,6 @@
   .hero-banner-img {
     width: 100%;
     height: auto;
-    max-height: none;
-    -webkit-mask-image: none;
-    mask-image: none;
   }
 
   .content-grid {

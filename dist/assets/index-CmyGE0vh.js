@@ -287,11 +287,6 @@
   `}function I(n){n.querySelectorAll(".category-tab").forEach(i=>{i.addEventListener("click",()=>{const e=i.dataset.category??"Tất cả";n.innerHTML=D(e),I(n)})})}function rn(){return`
     <section class="hero-banner" aria-label="Tour khám phá Cồn Cỏ hoang sơ 2 ngày 1 đêm">
       <div class="hero-media">
-        <div
-          class="hero-ambient-bg"
-          style="background-image: url('${c("/images/banner-con-co.webp")}');"
-          aria-hidden="true"
-        ></div>
         <picture class="hero-picture">
           <source
             media="(max-width: 600px)"
