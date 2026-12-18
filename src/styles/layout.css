@@ -138,7 +138,6 @@
 .hero-media {
   position: relative;
   width: 100%;
-  height: clamp(380px, 33vw, 470px);
   background: linear-gradient(180deg, #095ec4 0%, #0b3c7d 100%);
   display: flex;
   justify-content: center;
@@ -160,21 +159,15 @@
 .hero-picture {
   position: relative;
   z-index: 1;
-  display: flex;
-  justify-content: center;
-  height: 100%;
-  width: auto;
-  max-width: 100%;
+  display: block;
+  width: 100%;
+  max-width: var(--container-max);
 }
 
 .hero-banner-img {
   display: block;
-  height: 100%;
-  width: auto;
-  max-width: 100%;
-  object-fit: contain;
-  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 4%, #000 96%, transparent 100%);
-  mask-image: linear-gradient(90deg, transparent 0%, #000 4%, #000 96%, transparent 100%);
+  width: 100%;
+  height: auto;
 }
 
 /* Transparent info bar over bottom of banner (NO background strip) */
