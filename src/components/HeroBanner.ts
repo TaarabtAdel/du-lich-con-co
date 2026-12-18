@@ -4,6 +4,11 @@ export function renderHeroBanner(): string {
   return `
     <section class="hero-banner" aria-label="Tour khám phá Cồn Cỏ hoang sơ 2 ngày 1 đêm">
       <div class="hero-media">
+        <div
+          class="hero-ambient-bg"
+          style="background-image: url('${withBase('/images/banner-con-co.webp')}');"
+          aria-hidden="true"
+        ></div>
         <picture class="hero-picture">
           <source
             media="(max-width: 600px)"
