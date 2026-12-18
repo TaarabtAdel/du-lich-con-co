@@ -302,8 +302,8 @@
             src="${c("/images/banner-con-co.webp")}"
             alt="Tour khám phá Cồn Cỏ Hoang sơ 2 Ngày 1 đêm – Viên ngọc xanh của tỉnh Quảng Trị"
             class="hero-banner-img"
-            width="1920"
-            height="960"
+            width="1344"
+            height="756"
             fetchpriority="high"
           />
         </picture>

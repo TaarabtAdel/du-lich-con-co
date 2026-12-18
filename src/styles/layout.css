@@ -157,14 +157,14 @@
   height: auto;
 }
 
-/* Transparent info bar over bottom of banner (NO background strip) */
+/* Clean deep-blue info bar directly below banner wave (zero overlap, high readability) */
 .hero-info-bar {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
+  position: relative;
   z-index: 2;
-  background: transparent;
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  background: linear-gradient(90deg, #062b63 0%, #0b418c 55%, #073170 100%);
   color: #ffffff;
 }
 
@@ -173,7 +173,7 @@
   flex-wrap: wrap;
   align-items: center;
   gap: 10px 24px;
-  padding: 6px 18px 14px;
+  padding: 10px 18px;
 }
 
 .hero-info-item {
