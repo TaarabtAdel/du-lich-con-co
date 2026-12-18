@@ -148,7 +148,7 @@
   z-index: 1;
   display: block;
   width: 100%;
-  max-width: var(--container-max);
+  max-width: 1440px;
 }
 
 .hero-banner-img {
