@@ -25,10 +25,10 @@ function rewriteRelativePaths(html, depth) {
 
   return html
     // Normalize optional GitHub Pages base prefix first
-    .replace(/(src|href)="\/du-lich-con-co\//g, '$1="/')
+    .replace(/(src|srcset|href)="\/du-lich-con-co\//g, '$1="/')
     .replace(/url\((['"]?)\/du-lich-con-co\/images\//g, 'url($1/images/')
-    // Rewrite image paths (both img src and inline background-image url)
-    .replace(/src="\/images\//g, `src="${prefix}images/`)
+    // Rewrite image paths (img src, picture source srcset, and inline background-image url)
+    .replace(/(src|srcset)="\/images\//g, `$1="${prefix}images/`)
     .replace(/url\((['"]?)\/images\//g, `url($1${prefix}images/`)
     // Rewrite internal page links so both file:// and static hosting work
     .replace(/href="\/"/g, `href="${prefix}index.html"`)

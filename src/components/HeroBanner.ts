@@ -2,25 +2,28 @@ import { withBase } from '../utils/paths';
 
 export function renderHeroBanner(): string {
   return `
-    <section
-      class="hero-banner"
-      style="background-image: url('${withBase('/images/banner-con-co.webp')}');"
-      aria-label="Tour khám phá Cồn Cỏ hoang sơ 2 ngày 1 đêm"
-    >
-      <div class="container hero-content">
-        <div class="hero-title-block">
-          <span class="hero-kicker">Tour khám phá</span>
-          <p class="hero-main-title">Cồn Cỏ</p>
-          <p class="hero-sub-title">HOANG SƠ</p>
-          <div class="hero-duration-ribbon">
-            <span>2 ngày 1 đêm</span>
-          </div>
-        </div>
-
-        <p class="hero-quote">
-          Viên ngọc xanh<br />
-          của Quảng Trị
-        </p>
+    <section class="hero-banner" aria-label="Tour khám phá Cồn Cỏ hoang sơ 2 ngày 1 đêm">
+      <div class="hero-media">
+        <picture class="hero-picture">
+          <source
+            media="(max-width: 600px)"
+            srcset="${withBase('/images/banner-con-co-mobile.webp')}"
+            type="image/webp"
+          />
+          <source
+            media="(max-width: 1024px)"
+            srcset="${withBase('/images/banner-con-co-tablet.webp')}"
+            type="image/webp"
+          />
+          <img
+            src="${withBase('/images/banner-con-co.webp')}"
+            alt="Tour khám phá Cồn Cỏ Hoang sơ 2 Ngày 1 đêm – Viên ngọc xanh của tỉnh Quảng Trị"
+            class="hero-banner-img"
+            width="1920"
+            height="960"
+            fetchpriority="high"
+          />
+        </picture>
       </div>
 
       <div class="hero-info-bar">
