@@ -19,8 +19,8 @@ export function renderHeroBanner(): string {
             src="${withBase('/images/banner-con-co.webp')}"
             alt="Tour khám phá Cồn Cỏ Hoang sơ 2 Ngày 1 đêm – Viên ngọc xanh của tỉnh Quảng Trị"
             class="hero-banner-img"
-            width="1344"
-            height="756"
+            width="1280"
+            height="590"
             fetchpriority="high"
           />
         </picture>

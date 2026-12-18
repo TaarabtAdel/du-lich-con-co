@@ -148,7 +148,7 @@
   z-index: 1;
   display: block;
   width: 100%;
-  max-width: 1440px;
+  max-width: var(--container-max);
 }
 
 .hero-banner-img {
@@ -157,12 +157,12 @@
   height: auto;
 }
 
-/* Clean deep-blue info bar directly below banner wave (zero overlap, high readability) */
+/* Clean deep-blue info bar directly below banner wave (aligned to 1280px container) */
 .hero-info-bar {
   position: relative;
   z-index: 2;
   width: 100%;
-  max-width: 1440px;
+  max-width: var(--container-max);
   margin: 0 auto;
   background: linear-gradient(90deg, #062b63 0%, #0b418c 55%, #073170 100%);
   color: #ffffff;
