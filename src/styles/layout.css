@@ -157,14 +157,19 @@
   height: auto;
 }
 
-/* Clean deep-blue info bar directly below banner wave (aligned to 1280px container) */
+/* Semi-transparent frosted glass info bar along bottom edge of banner */
 .hero-info-bar {
-  position: relative;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 0;
   z-index: 2;
   width: 100%;
   max-width: var(--container-max);
-  margin: 0 auto;
-  background: linear-gradient(90deg, #062b63 0%, #0b418c 55%, #073170 100%);
+  background: rgba(7, 34, 72, 0.56);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
   color: #ffffff;
 }
 
