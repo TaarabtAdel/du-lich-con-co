@@ -899,6 +899,13 @@
     gap: 12px;
   }
 
+  .highlight-card-head-title span {
+    color: #0b5ed7;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1.5px;
+  }
+
   .highlight-media-row {
     grid-template-columns: 88px 1fr;
   }

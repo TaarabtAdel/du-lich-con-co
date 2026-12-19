@@ -324,14 +324,14 @@ export function bindBookingForm(root: ParentNode): void {
       `- Trang đăng ký: ${window.location.href}`,
     ].join('\n');
 
-    const mailtoHref = `mailto:${SITE_INFO.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(emailBody)}`;
+    const mailtoHref = `mailto:${SITE_INFO.bookingEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(emailBody)}`;
 
     const btnTextEl = submitBtn.querySelector('span');
     submitBtn.disabled = true;
     if (btnTextEl) btnTextEl.textContent = 'ĐANG GỬI ĐĂNG KÝ...';
 
     try {
-      const response = await fetch(`https://formsubmit.co/ajax/${SITE_INFO.email}`, {
+      const response = await fetch(`https://formsubmit.co/ajax/${SITE_INFO.bookingEmail}`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -357,7 +357,7 @@ export function bindBookingForm(root: ParentNode): void {
 
       feedback.className = 'booking-feedback is-success';
       feedback.innerHTML = `
-        <strong>Đã gửi đăng ký thành công về ${SITE_INFO.email}!</strong><br/>
+        <strong>Đã gửi đăng ký thành công về ${SITE_INFO.bookingEmail}!</strong><br/>
         Cảm ơn <strong>${escapeHtml(fullName)}</strong> đã đặt tour cho <strong>${guestCount} khách</strong> (khởi hành ${escapeHtml(formattedDate)}).
         ${SITE_INFO.brandName} sẽ liên hệ qua Zalo/SĐT <strong>${escapeHtml(phone)}</strong> trong ít phút hoặc gọi nhanh <a href="${SITE_INFO.hotlineHref}" style="text-decoration:underline;font-weight:700">${SITE_INFO.hotlineDisplay}</a>.
       `;
@@ -366,7 +366,7 @@ export function bindBookingForm(root: ParentNode): void {
       feedback.className = 'booking-feedback is-error';
       feedback.innerHTML = `
         Không thể gửi tự động lúc này (do kết nối mạng). Bạn vui lòng bấm
-        <a href="${mailtoHref}" style="text-decoration:underline;font-weight:700;color:#961d1d">Gửi trực tiếp qua Email (${SITE_INFO.email})</a>
+        <a href="${mailtoHref}" style="text-decoration:underline;font-weight:700;color:#961d1d">Gửi trực tiếp qua Email (${SITE_INFO.bookingEmail})</a>
         hoặc gọi Hotline <a href="${SITE_INFO.hotlineHref}" style="text-decoration:underline;font-weight:700;color:#961d1d">${SITE_INFO.hotlineDisplay}</a>.
       `;
     } finally {

@@ -43,7 +43,7 @@ function buildVanillaJs() {
  * validate & gửi thông tin đặt tour về phuocqt1989@gmail.com
  */
 (function () {
-  var SITE_EMAIL = 'phuocqt1989@gmail.com';
+  var SITE_EMAIL = 'taitam8590@gmail.com';
   var SITE_BRAND = 'Phước An DMZ';
   var HOTLINE_DISPLAY = '0911 212 246';
   var HOTLINE_HREF = 'tel:0911212246';

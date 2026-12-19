@@ -27,6 +27,7 @@ export const SITE_INFO = {
   hotlineHref: 'tel:0911212246',
   address: 'Đông Hà, tỉnh Quảng Trị',
   email: 'phuocqt1989@gmail.com',
+  bookingEmail: 'taitam8590@gmail.com',
   website: 'www.phuocandmz.vn',
   zaloUrl: 'https://zalo.me/0911212246',
   messengerUrl: 'https://m.me/phuocandmz',
